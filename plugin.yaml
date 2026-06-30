@@ -1,0 +1,9 @@
+name: telegram-inline
+version: 0.1.0
+description: "Telegram inline-query mode for Hermes. Type @yourbot <question> in any chat, tap the card, and the agent's answer replaces the placeholder in-place. Two-phase by necessity: Telegram requires an answerInlineQuery reply within ~10s, so phase 1 returns an instant placeholder card and phase 2 (chosen_inline_result) runs the agent and editMessageText-es the real answer in. Auth is fail-closed via the adapter's existing callback-auth path. Monkey-patches the live TelegramAdapter, so it survives hermes update."
+author: nori
+kind: standalone
+platforms:
+  - linux
+  - macos
+  - windows
